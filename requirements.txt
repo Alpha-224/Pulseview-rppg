@@ -1,0 +1,9 @@
+torch>=2.5.1
+torchvision
+numpy
+scipy
+opencv-python-headless
+pandas
+fastapi
+uvicorn
+python-multipart

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pth
+venv/
+
+# Node
+pulseview/node_modules/
+pulseview/dist/
+
+# Data
+*.npy
+*.avi
+*.mp4
+*.webm
+data/
+
+# Misc
+*.json
+.DS_Store
